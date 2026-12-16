@@ -1,0 +1,21 @@
+# 统一换行
+* text=auto eol=lf
+
+# 二进制文件
+*.png binary
+*.jpg binary
+*.zip binary
+*.exe binary
+*.mp4 binary
+*.wav binary
+*.mp3 binary
+
+# 打包产物是单文件构建结果，不计入语言统计
+versions/**/release/**/*.html linguist-generated=true
+versions/*/联机版-v1.2.0-Node/index.html linguist-generated=true
+
+# 文档
+docs/*.md linguist-documentation
+CHANGELOG.md linguist-documentation
+CREDITS.md linguist-documentation
+DISCLAIMER.md linguist-documentation

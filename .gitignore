@@ -1,0 +1,6 @@
+# 构建产物（由 node build.js 生成，不提交）
+versions/*/source/demo.html
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
